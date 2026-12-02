@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contrast-ratio.org/sitemap.xml
